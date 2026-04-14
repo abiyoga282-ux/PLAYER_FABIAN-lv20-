@@ -1,0 +1,23 @@
+.btn-start {
+  @apply bg-green-500 hover:bg-green-600 px-6 py-3 rounded-xl text-lg transition;
+}
+
+.menu-btn {
+  @apply px-6 py-3 rounded-xl w-48 text-center transition hover:scale-105;
+}
+
+.card {
+  @apply bg-gray-800 p-6 rounded-xl max-w-xl shadow-lg;
+}
+
+.bar-bg {
+  @apply w-full bg-gray-700 rounded-full h-4;
+}
+
+.bar-fill {
+  @apply h-4 rounded-full;
+}
+
+.project-card {
+  @apply bg-gray-800 p-4 rounded-xl transition hover:scale-105 shadow-md;
+}

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FABIAN RPG!!!</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Style -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    .glow:hover {
+      box-shadow: 0 0 20px rgba(255,255,255,0.4);
+    }
+
+    .fade-in {
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { 
+        opacity: 0; 
+        transform: translateY(20px); 
+      }
+      to { 
+        opacity: 1; 
+        transform: translateY(0); 
+      }
+    }
+
+    .btn:active {
+      transform: scale(0.95);
+    }
+  </style>
+</head>
+
+<body class="bg-gradient-to-b from-gray-900 via-gray-800 to-black text-white font-sans">
+
+  <!-- Start Screen -->
+  <section class="h-screen flex flex-col items-center justify-center text-center fade-in">
+    
+    <h1 class="text-6xl font-extrabold mb-6 tracking-wide">
+      FABIAN LVL 20
+    </h1>
+
+    <p class="mb-10 text-gray-400 text-lg">
+      Press Start to View FABIAN (lvl 20) stats
+    </p>
+
+    <a href="#menu" 
+       class="btn glow bg-green-500 px-10 py-4 text-xl rounded-2xl font-bold shadow-lg hover:scale-110 transition">
+        START 
+    </a>
+
+  </section>
+
+  <!-- Main Menu -->
+  <section id="menu" class="min-h-screen flex flex-col items-center justify-center gap-6 fade-in">
+
+    <h2 class="text-5xl font-bold mb-6 tracking-wide">
+       MAIN MENU
+    </h2>
+
+    <a href="profile.html" 
+       class="btn glow bg-blue-500 px-12 py-5 text-xl rounded-2xl w-64 text-center font-bold shadow-lg hover:scale-110 transition">
+        PROFILE
+    </a>
+
+    <a href="skills.html" 
+       class="btn glow bg-purple-500 px-12 py-5 text-xl rounded-2xl w-64 text-center font-bold shadow-lg hover:scale-110 transition">
+        SKILLS
+    </a>
+
+    <a href="projects.html" 
+       class="btn glow bg-yellow-500 px-12 py-5 text-xl rounded-2xl w-64 text-center font-bold shadow-lg hover:scale-110 transition">
+        PROJECTS
+    </a>
+
+    <a href="contact.html" 
+       class="btn glow bg-red-500 px-12 py-5 text-xl rounded-2xl w-64 text-center font-bold shadow-lg hover:scale-110 transition">
+        CONTACT
+    </a>
+
+    <a href="achievement.html" 
+        class="btn glow bg-pink-500 px-12 py-5 text-xl rounded-2xl w-64 text-center font-bold shadow-lg hover:scale-110 transition">
+        ACHIEVEMENT
+    </a>
+
+  </section>
+
+</body>
+</html>
